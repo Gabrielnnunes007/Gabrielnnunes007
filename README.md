@@ -27,8 +27,10 @@ Transformo dados do ERP em relatórios de vendas, custos e margem para a diretor
 |---|---|---|
 | **Barn Lodge ERP** | ERP web em produção para seis restaurantes. Levantei processos e regras de negócio, conduzi a construção com IA, testei com a operação e publiquei (código privado). | Supabase, Render, Claude |
 | **[Second Brain + JARVIS](https://second-brain-gabriel.netlify.app/demo)** | Sistema de produtividade em produção com assistente de IA que consulta os dados e só altera algo com aprovação. Integrações com Google Agenda e Strava. [Ver demonstração](https://second-brain-gabriel.netlify.app/demo) | Node.js, PostgreSQL, API do Claude |
-| **Data Quest** | Plataforma gamificada para aprender SQL, Python e Power BI, com missões, provas e progresso salvo. | Supabase, Netlify |
+| **[Data Quest](https://github.com/Gabrielnnunes007/Data-Quest)** | RPG para aprender dados: 305 exercícios de SQL e 250 de Python verificados no navegador, Power BI, bosses e progresso salvo. | React, TypeScript, Supabase, PGlite |
 | **Análises de vendas com SQL** | Maven Coffee Shop Sales (~149 mil registros). | SQL Server, PostgreSQL |
+| **[Pipeline de vendas para BI](https://github.com/Gabrielnnunes007/Pipeline-Vendas-BI)** | Automação que trata o relatório de vendas do ERP com Python e carrega no SQL Server para o Power BI. | Python, pandas, SQL Server, Power BI |
+| **[Tracker de Hábitos](https://github.com/Gabrielnnunes007/rotine)** | Tracker semanal de hábitos em um único HTML, com sequência, metas e análise de constância. | HTML, CSS, JavaScript |
 
 ---
 
