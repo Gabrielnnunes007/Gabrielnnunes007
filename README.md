@@ -1,22 +1,38 @@
-# 🔥 Hey there! I'm Gabriel!
+# Olá, eu sou o Gabriel 👋
 
-🚀 **Back-end Developer | Focused on Java and Python**  
-🎯 **Currently specializing in Java and Software Engineering**  
-💡 **Pursuing a career as a Software Developer**  
+📊 **Analista de Dados | Automação e IA aplicada a negócios**  
+🍽️ Tecnologia e dados num grupo de seis restaurantes em Vinhedo/SP  
+🎯 Buscando uma vaga em análise de dados
+
+Transformo dados do ERP em relatórios de vendas, custos e margem para a diretoria, e uso IA para automatizar o que dá para automatizar.
 
 ---
 
-## 💻 Technologies & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+## 💻 Tecnologias
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## 📈 GitHub Stats  
+## 🚀 Projetos
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **Barn Lodge ERP** | ERP web em produção para seis restaurantes. Levantei processos e regras de negócio, conduzi a construção com IA, testei com a operação e publiquei (código privado). | Supabase, Render, Claude |
+| **[Second Brain + JARVIS](https://second-brain-gabriel.netlify.app/demo)** | Sistema de produtividade em produção com assistente de IA que consulta os dados e só altera algo com aprovação. Integrações com Google Agenda e Strava. [Ver demonstração](https://second-brain-gabriel.netlify.app/demo) | Node.js, PostgreSQL, API do Claude |
+| **Data Quest** | Plataforma gamificada para aprender SQL, Python e Power BI, com missões, provas e progresso salvo. | Supabase, Netlify |
+| **Análises de vendas com SQL** | Maven Coffee Shop Sales (~149 mil registros). | SQL Server, PostgreSQL |
+
+---
+
+## 📈 GitHub Stats
 <div align="center">
   <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Gabrielnnunes007&show_icons=true&theme=calm_pink&include_all_commits=true&count_private=true"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielnnunes007&layout=compact&langs_count=16&theme=calm_pink"/>
@@ -24,9 +40,7 @@
 
 ---
 
-## 🌎 Social Media
+## 🌎 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gabriel-nunes-33b408258/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabsgab1234@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabriel__nnunes)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](gabsgab1234@gmail.com)
-
----
