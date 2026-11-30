@@ -36,7 +36,7 @@ Transformo dados do ERP em relatórios de vendas, custos e margem para a diretor
 
 ## 📈 GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Gabrielnnunes007&show_icons=true&theme=calm_pink&hide_border=true&rank_icon=github&cache_seconds=86400"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Gabrielnnunes007&show_icons=true&theme=calm_pink&hide_border=true&rank_icon=github&hide=stars,issues,contribs&cache_seconds=86400"/>
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielnnunes007&layout=compact&langs_count=6&theme=calm_pink&hide_border=true&hide=jupyter%20notebook&cache_seconds=86400"/>
 </div>
 
